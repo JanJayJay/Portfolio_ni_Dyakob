@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student portfolio ko.">
+  <title>Olfato | Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head> 
+
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Olfato home"><span class="brand-mark">JJ</span><span>OLFATO<span class="brand-dot">/</span>PORTFOLIO</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+    </nav>
+
+  </header>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> BSIT STUDENT · In Cavite State Univesity Silang Campus</div>
+        <h1>Tamad man.<br><span class="gradient-text">Pero may pangarap.</span></h1>
+        <p class="hero-text">Ako nga pala si<strong> Jhann Jacob "Janjayjay" Galit Olfato</strong> — Handang magpakilala para sainyo.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Mahihirap kong inaaral <span>↓</span></a>
+          <a class="button button-quiet" href="#contact">Chat nyoko, Textmates tayo <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>Sitio Ibayong Ilat, Kaong, Silang, Cavite</span>
+      </div>
+      <div class="hero-visual" aria-label="Decorative portfolio illustration">
+        <div class="orbit orbit-large"></div><div class="orbit orbit-small"></div>
+        <div class="code-card">
+          <div class="code-top"><span></span><span></span><span></span><small>Wussup Geng!</small></div>
+          <div class="code-lines">
+            <p> <span class="code-blue">Ewan</span> = {</p>
+            <p> &nbsp; name: <span class="code-green">'Janjayjay'</span>,</p>
+            <p> &nbsp; passion: <span class="code-green">'Undecided'</span>,</p>
+            <p> &nbsp; learning: <span class="code-green">'Anything New'</span></p>
+          </div>
+        </div>
+        <div class="floating-chip chip-top"> Palaging makulit</div>
+        <div class="hero-spark spark-one">✳</div><div class="hero-spark spark-two">+</div>
+      </div>
+      <a class="scroll-hint" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-label">01 / ABOUT ME</div>
+      <div class="about-grid">
+        <div><h2>Mataas tumalon<br><span>bente baon.</span></h2></div>
+        <div class="about-content">
+          <p>Im Jhann Jacob Galit Olfato you can also call me JJ or Cob. Im 19 years old born and raised at the Province Cavite. The date im born is October 26, 2007. I'm a kid that is undecided about my path but eager to learn what i do in the present time.</p>
+          <div class="about-facts">
+            <div><span class="fact-number">01</span><span><H2>JUST</H2></span></div>
+            <div><span class="fact-number">02</span><span><H2>DO</H2></span></div>
+            <div><span class="fact-number">03</span><span><H2>IT.</H2></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-label">02 / SKILLS & INTERESTS</div>
+      <div class="section-heading-row"><h2>What I'm <span class="gradient-text">exploring.</span></h2><p>Skills grow with practice.<br>Here are some of my current focus areas.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><h3>Programming</h3><p>Learning the fundamentals of writing clean, logical code.</p><div class="skill-tags"><span>HTML</span><span>CSS</span><span>C++ basics</span></div></article>
+        <article class="skill-card"><h3>Web Development</h3><p>Building responsive pages and exploring user-friendly design.</p><div class="skill-tags"><span>Layout</span><span>Responsive UI</span><span>VS Code</span></div></article>
+        <article class="skill-card"><h3>BASKETBALL</h3><p>Playing and watching basketball games is one of my hobbies since i was a kid.</p><div class="skill-tags"><span>Varsity</span><span>Municipal Meet</span><span>Provincial Meet</span></div></article>
+        <article class="skill-card"><h3>COOKING</h3><p>Having to cook different dishes is fun.</p><div class="skill-tags"><span>Pinoy dishes</span><span>Italian pasta</span><span>Midnight FT</span></div></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-label">03 / SELECTED PROJECTS</div>
+      <div class="section-heading-row"><h2>Things I've <span class="gradient-text">worked on.</span></h2><p>School projects and practice builds<br>that help me learn by making.</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-art art-circuit"><div class="circuit-board"><span class="circuit-line line-a"></span><span class="circuit-line line-b"></span><span class="circuit-line line-c"></span><span class="led led-red"></span><span class="led led-yellow"></span><span class="led led-green"></span><div class="chip">ARDUINO<br><small>UNO</small></div></div><span class="art-caption">01 / HARDWARE</span></div>
+          <div class="project-info"><div class="project-type">ARDUINO · C++</div><h3>Traffic Light Simulator</h3><p>A simple traffic light circuit using red, yellow, and green LEDs with timed transitions.</p><div class="project-footer"><span>Hardware basics</span><span class="project-arrow">↗</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-web"><div class="browser-window"><div class="browser-bar"><b></b><b></b><b></b></div><div class="browser-content"><div class="browser-title"></div><div class="browser-row"><span></span><span></span></div><div class="browser-block"></div></div></div><span class="art-caption">02 / WEB DESIGN</span></div>
+          <div class="project-info"><div class="project-type">HTML · CSS</div><h3>Personal Portfolio</h3><p>A responsive website introducing my background, skills, and learning journey.</p><div class="project-footer"><span>Web development</span><span class="project-arrow">↗</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-database"><div class="database-graphic"><div class="db-layer layer-one">DATABASE</div><div class="db-layer layer-two">TABLES</div><div class="db-layer layer-three">QUERIES</div></div><span class="art-caption">03 / DATABASE</span></div>
+          <div class="project-info"><div class="project-type">DATABASE · SQL CONCEPTS</div><h3>Database Exercises</h3><p>Practice activities exploring relational concepts, queries, and structured data.</p><div class="project-footer"><span>Data fundamentals</span><span class="project-arrow">↗</span></div></div>
+        </article>
+      </div>
+
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel"><div class="section-label">04 / CONTACT</div><h2>Have an idea?<br><span class="gradient-text">Let's make it happen.</span></h2><p>I'm open to learning opportunities, collaboration, and connecting with fellow tech enthusiasts.</p><a class="button button-primary" href="mailto:your.email@example.com">Email me <span>↗</span></a><div class="contact-decoration">✳</div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">O.</span><span>OLFATO<span class="brand-dot">/</span>PORTFOLIO</span></a><p>Designed & built with curiosity. © <span id="year"></span> Olfato</p><a href="#home" class="back-top">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
